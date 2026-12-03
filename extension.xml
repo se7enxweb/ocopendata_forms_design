@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ocopendata_forms_design">
+    <metadata>
+        <name>ocopendata_forms_design</name>
+        <version>1.4.3</version>
+        <status>community</status>
+        <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/ocopendata_forms_design</info_url>
+    </metadata>
+</extension>
